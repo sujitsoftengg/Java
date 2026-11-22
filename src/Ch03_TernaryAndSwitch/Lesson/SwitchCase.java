@@ -10,7 +10,7 @@ public class SwitchCase {
         int day = input.nextInt();
 
         String[] weekDay = {"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"};
-        String[] myWork = {"DSA", "System Design", "Computer Network", "Engg. Math", "Python", "Development"};
+        String[] myWork = {"Ch25_DSA", "System Design", "Computer Network", "Engg. Math", "Python", "Development"};
         // Switch Case
         switch (day) {
             case 1:

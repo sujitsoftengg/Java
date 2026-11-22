@@ -11,21 +11,9 @@ public class TestingMultiThreadExecutor {
         ExecutorService service = Executors.newFixedThreadPool(3);
 
         for (int i = 0; i < 10; i++) {
-            TaskPrint task = new TaskPrint((char)('A'+i));
+            TaskPrint task = new TaskPrint((char)('A'+i));  // A + i means A, B, C...
             service.submit(task);
         }
-
-//        TaskPrint task1 = new TaskPrint('*');
-//        TaskPrint task2 = new TaskPrint('$');
-//        TaskPrint task3 = new TaskPrint('#');
-//        TaskPrint task4 = new TaskPrint('^');
-//        TaskPrint task5 = new TaskPrint('@');
-
-//        service.submit(task1);
-//        service.submit(task2);
-//        service.submit(task3);
-//        service.submit(task4);
-//        service.submit(task5);
 
         service.shutdown(); // normal shutdown
         System.out.println("\n *************************1");
