@@ -23,8 +23,7 @@ public class TestReduce {
                                             return integer + integer2;
                                         }
                                     });
-
-        System.out.println(functionalSum);
+       System.out.println(functionalSum);
 
 
         // Lambda Programming
