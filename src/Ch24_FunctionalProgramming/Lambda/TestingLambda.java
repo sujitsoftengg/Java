@@ -29,9 +29,8 @@ public class TestingLambda {
             (a, b) -> {
             int sum = a + b
             System.out.println(sum)
-         */
 
-        int sum = (int 5, int 4) -> (5 + 4)
+         */
 
 
 
