@@ -1,4 +1,4 @@
-package Ch24_FunctionalProgramming;
+package Ch24_FunctionalProgramming.Stream;
 
 import java.util.List;
 import java.util.function.Consumer;
