@@ -1,6 +1,5 @@
-package Ch24_FunctionalProgramming.Ch25_DSA.DSA02_Array;
+package Ch25_DSA.DSA02_Array;
 
-import java.lang.reflect.Array;
 import java.util.Arrays;
 
 public class MedianOfTwoArrays {

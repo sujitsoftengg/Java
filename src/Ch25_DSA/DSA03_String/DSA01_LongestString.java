@@ -1,4 +1,4 @@
-package Ch24_FunctionalProgramming.Ch25_DSA.DSA03_String;
+package Ch25_DSA.DSA03_String;
 
 import java.util.*;
 
