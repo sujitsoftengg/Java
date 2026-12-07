@@ -42,7 +42,7 @@ public class C35_NumOccurrencesInArray {
         if (howManyTimes != 0){
             System.out.print("Yes Number is Matched in this Array " + howManyTimes + " Times");
         }else {
-            System.out.print("No Number is Not Matched in this Array");
+            System.out.print("No, Number is Not Matched in this Array");
         }
         return howManyTimes;
     }

@@ -1,5 +1,7 @@
 package Ch01_Basics.Chalanges;
 
+import java.lang.reflect.Array;
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class C34_ArraySumAndAverage {
@@ -35,7 +37,8 @@ public class C34_ArraySumAndAverage {
     }
 
     public static int sumOfArrayElement(int[] myArray){
-        int[] newArray = myArray;
+//        int[] newArray = myArray;
+        int[] newArray = Arrays.copyOf(myArray, myArray.length);
         int totalofArrayElement =0;
         int i = 0;
         while (i < newArray.length){

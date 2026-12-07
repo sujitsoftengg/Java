@@ -26,6 +26,7 @@ public class C24_sumOfDigit {
             System.out.println("digit = " + digit);
 
             sum += digit;
+
             userNum = userNum / 10;
             System.out.println("userNum= " + userNum);
 

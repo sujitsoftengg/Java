@@ -1,5 +1,6 @@
 package Ch01_Basics.Chalanges;
 
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class All_Utility {
@@ -169,9 +170,8 @@ public class All_Utility {
     }
 
     public static int[] ReverseArray(int[] array){
-        int[] userArray = array;
+        int[] userArray = Arrays.copyOf(array, array.length);
         int userArrayLength = userArray.length;
-
         int i = 0;
         while (i < userArrayLength/2){
             int temp = userArray[i];

@@ -2,13 +2,15 @@ package Ch01_Basics.Chalanges;
 
 import java.util.Scanner;
 
-public class C30_ArmstrongNum {
+public class    C30_ArmstrongNum {
 
     static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         int userNum = InputNum(input);
         boolean isArmstrong = CheckArmstrongNum(userNum);
         System.out.println("is Armstrong ? " + isArmstrong);
+
+
     }
 
     public static int InputNum(Scanner input){

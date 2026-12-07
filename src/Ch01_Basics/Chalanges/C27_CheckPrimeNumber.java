@@ -8,6 +8,10 @@ public class C27_CheckPrimeNumber {
         int userInputNumber = userInput(input);
         boolean isPrime = checkPrimeNumber(userInputNumber);
         System.out.println("Is Prime Number ? " + isPrime);
+
+        System.out.println("-------------------------------");
+        boolean isPrimeNumber = isPrime(userInputNumber);
+        System.out.println("Is Prime Number ? " + isPrimeNumber);
     }
 
     public static int userInput(Scanner input){
@@ -20,6 +24,10 @@ public class C27_CheckPrimeNumber {
         boolean isPrime = true;
         int i = 2;
 
+        if (num < 2){
+            return false;
+        }
+
         while (i < num){
             if(userNumber % i == 0){
                 isPrime = false;
@@ -28,5 +36,23 @@ public class C27_CheckPrimeNumber {
         }
         return isPrime;
     }
+
+    public static boolean isPrime(int num){
+        int userNumber = num;
+        boolean isPrime = true;
+        int i = 2;
+        if (num < 2){
+            return false;
+        }
+        while (i < Math.sqrt(num)){
+            if(userNumber % i == 0){
+                isPrime = false;
+            }
+            i++;
+        }
+        return isPrime;
+    }
+
+
 
 }

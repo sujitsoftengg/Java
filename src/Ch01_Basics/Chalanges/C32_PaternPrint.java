@@ -58,10 +58,53 @@ public class C32_PaternPrint {
 
     public static void ReverseLeftHalfPyramid(int num){
         System.out.println("----------------Reverse Left Half Pyramid Pattern----------------");
+
+        int userInputRow = num;
+        int i = 1;
+        while (i <= userInputRow){
+
+            int j = 1;
+            while (j <= userInputRow-i){
+                System.out.print("  ");
+                j++;
+            }
+
+            int k = 1;
+            while(k <= i){
+                System.out.print(" *");
+                k++;
+            }
+            i++;
+            System.out.println();
+
+        }
+
     }
 
     public static void ReverseRightHalfPyramid(int num){
         System.out.println("----------------Reverse Right Half Pyramid Pattern----------------");
+        int userInputRow = num;
+        int i = 1;
+
+        while (i <= userInputRow){
+            int j = 1;
+            while (j <= userInputRow-i){
+                System.out.print("* ");
+                j++;
+            }
+
+            int k = 1;
+            while(k <= i){
+                System.out.print("  ");
+                k++;
+            }
+            System.out.println();
+            i++;
+        }
+
+
+
+
     }
 
     public static void FullPyramid(int num){

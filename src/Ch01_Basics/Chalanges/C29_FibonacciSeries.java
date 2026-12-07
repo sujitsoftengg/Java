@@ -21,7 +21,7 @@ public class C29_FibonacciSeries {
         int secondTerm = 1;
         int count = 0;
 
-        while (count <= userNum){
+        while (count < userNum){
             System.out.print(firstTerm + " ");
             int nextTerm = firstTerm + secondTerm;
             firstTerm = secondTerm;
@@ -29,13 +29,13 @@ public class C29_FibonacciSeries {
             count++;
         }
 
-        System.out.println("For Loop");
+        System.out.println("\nFor Loop");
 
 
         int prevNum = 0;
         int currentNum = 1;
 
-        for (int i=0; i<= userNum; i++){
+        for (int i=0; i< userNum; i++){
             System.out.print(prevNum + " ");
             int nextNum = prevNum + currentNum;
             prevNum = currentNum;
