@@ -2,10 +2,10 @@ package Ch02_ObjectAndClass.Chalanges.College;
 
 public class Course {
     static int maxCapicity;
-
     String courseName;
     int enrollments;
     String[] enrolledStudents;
+
     Course(String CourseName) {
         this.courseName = CourseName;
         this.enrollments = 0;

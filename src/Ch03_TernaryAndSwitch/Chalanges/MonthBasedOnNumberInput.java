@@ -9,7 +9,7 @@ public class MonthBasedOnNumberInput {
         System.out.print("Enter Number of Month : ");
         int monthNumber = input.nextInt();
 
-        String[] monthName = {"January", "Febuary", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
+        String[] monthName = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
 
         String output = switch (monthNumber){
             case 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 -> monthName[monthNumber-1];

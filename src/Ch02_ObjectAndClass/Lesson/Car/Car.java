@@ -14,9 +14,14 @@ public class Car {
     double carPrice;
     static int totalCarSold;
 
-    // Initializing Block {}
+    // Initializing Block with static {} initialization with class
     static {
         totalCarSold = 0;
+    }
+
+    // Initializing Block without static {} initialization with every object new
+    {
+        System.out.println("Instance Block");
     }
 
     // Default without parameter Constructor
@@ -44,7 +49,7 @@ public class Car {
 
     //
 
-    // Instance Method with static
+    // Instance Method without static
     public boolean isAllowedToDrive() {
         return this.age >= minAgeForDriving;
     }
@@ -74,7 +79,7 @@ public class Car {
     }
 
     public void addFuel(float currentFuelInLiters) {
-        System.out.println("Car Refule " + currentFuelInLiters + " liter");
+        System.out.println("Car Refuel " + currentFuelInLiters + " liter");
         this.currentFuelInLiters += currentFuelInLiters;
     }
 

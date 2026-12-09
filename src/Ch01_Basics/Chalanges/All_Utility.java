@@ -277,9 +277,9 @@ public class All_Utility {
     public static int[][] input2DArray(Scanner input, int row, int column){
         int[][] userArray = new int[row][column];
         int i = 0;
-        while (i < userArray.length){
+        while (i < userArray.length){  // row
             int j = 0;
-            while (j < userArray[i].length){
+            while (j < userArray[i].length){  // column
                 System.out.println("Enter the row " + (i+1) + " And column " + (j+1) + " Number : ");
                 userArray[i][j] = input.nextInt();
                 j++;

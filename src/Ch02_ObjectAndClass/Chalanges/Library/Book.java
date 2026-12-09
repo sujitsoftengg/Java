@@ -32,7 +32,6 @@ public class Book {
     }
 
     static int getTotalBooks(){
-
         return totalNoOfBooks;
     }
 
